@@ -65,7 +65,7 @@
       "relativePath": "Coordination/Galaxy Walk/GalaxyWalk.dll",
       "version": "1.0.0.0",
       "url": "https://raw.githubusercontent.com/Graviton-Tech/Revit-Plugins/main/Coordination/Galaxy%20Walk/GalaxyWalk.dll",
-      "sha256": "6348249d608aeb0833fc8604dcf6428defe718c233e9396a155b3df0c80e3eb5"
+      "sha256": "a8f5af20db8ef77b76108e084535c24b71934caa677c4e8da15aeb926e34f12a"
     },
     {
       "relativePath": "Coordination/Galaxy Walk/GravitonLicensing.dll",
@@ -83,7 +83,7 @@
       "relativePath": "Coordination/Galaxy Walk/net8/GalaxyWalk.dll",
       "version": "1.0.0.0",
       "url": "https://raw.githubusercontent.com/Graviton-Tech/Revit-Plugins/main/Coordination/Galaxy%20Walk/net8/GalaxyWalk.dll",
-      "sha256": "05351d11ec1c5a354480acc28767f0e296008326d988b501f58aba79365a0e00"
+      "sha256": "29ed3f19fa37f52c6403853cc5c723278c523cab26f2c79e21c639234e31cd31"
     },
     {
       "relativePath": "Coordination/Galaxy Walk/net8/GravitonLicensing.dll",
