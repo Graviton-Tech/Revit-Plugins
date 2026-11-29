@@ -311,7 +311,7 @@
       "relativePath": "Manage/Site Control/SiteControl.dll",
       "version": "27.0.0.0",
       "url": "https://raw.githubusercontent.com/Graviton-Tech/Revit-Plugins/main/Manage/Site%20Control/SiteControl.dll",
-      "sha256": "7b752295b4d9e48b2909d6555acb03069d0473842ba388c3a32f627879bf4ac0"
+      "sha256": "7ee6eee7f608e5f18c0372ae2bf992f18940ab60d3933f6148b0d159882b0b96"
     },
     {
       "relativePath": "Manage/Site Control/System.Security.Cryptography.ProtectedData.dll",
@@ -329,7 +329,7 @@
       "relativePath": "Manage/Site Control/net8/SiteControl.dll",
       "version": "27.0.0.0",
       "url": "https://raw.githubusercontent.com/Graviton-Tech/Revit-Plugins/main/Manage/Site%20Control/net8/SiteControl.dll",
-      "sha256": "bc9311c964c40b86a4913ae67eac38f989e7381c309088867223c7f1d20c1289"
+      "sha256": "eedde7981c2ec377c9e5a2a6c1c960a9388103098009d1543c5582f27b6ee6c6"
     },
     {
       "relativePath": "Manage/Warning Review/GravitonLicensing.dll",
